@@ -75,5 +75,5 @@
   "bugs": {
     "url": "https://github.com/archival-IIIF/viewer/issues"
   },
-  "packageManager": "pnpm@12.0.0"
+  "packageManager": "pnpm@12.30.1"
 }
