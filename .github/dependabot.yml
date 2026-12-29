@@ -1,0 +1,15 @@
+# Only security updates: they are enabled in the repository settings
+# ("Dependabot security updates"). The limit of 0 turns off regular
+# version updates.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 0
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
