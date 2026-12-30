@@ -26,5 +26,11 @@ jobs:
       - name: Lint
         run: pnpm run lint
 
+      - name: Check licenses
+        uses: actions/dependency-review-action@v5
+        with:
+          vulnerability-check: false
+          allow-licenses: MIT, ISC, Apache-2.0, BSD-2-Clause, BSD-3-Clause, BlueOak-1.0.0, MPL-2.0, CC-BY-4.0
+
       - name: Build
         run: pnpm run build
